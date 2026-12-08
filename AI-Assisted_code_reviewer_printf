@@ -1,4 +1,4 @@
-## 1. Introduction
+## 1. Introduction ##
 
 I have a custom printf in C. I asked an AI to review part of it and checked whether its advice was right. I did not change the code. Files reviewed: _putchar.c, print_number.c, print_string.c.
 
